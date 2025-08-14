@@ -1,7 +1,7 @@
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png)](#table-of-contents)
 # Push Kontak
 
-***Push Kontak dibuat dengan nodejs menggunakan library [Bailyes](https://github.com/WhiskeySockets/Baileys)***
+***Push Kontak dibuat dengan nodejs menggunakan library [Bailyes](
 
 <p align="center">
 <img width="" src="https://img.shields.io/github/repo-size/resahdevv/Push-Kontak?color=green&label=Repo%20Size&style=for-the-badge&logo=appveyor">
