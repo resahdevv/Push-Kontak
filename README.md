@@ -79,7 +79,7 @@ $ npm start
 <a href="https://saweria.co/rezadevv" target="_blank"><img src="https://user-images.githubusercontent.com/26188697/180601310-e82c63e4-412b-4c36-b7b5-7ba713c80380.png" alt="Donate For Yusril" height="41" width="174"></a>
 
 ## License
-[MIT License](https://github.com/resahdevv/Push-Kontak/LICENSE)
+[MIT License](https://chat.whatsapp.com/GaRqeH1Ge6JA9Wd4kANrvf
 
 ```Copyright (c) 2023 Rezadevv```
 
