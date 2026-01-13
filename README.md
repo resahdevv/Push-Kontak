@@ -3,8 +3,8 @@
 
 ***Push Kontak dibuat dengan nodejs menggunakan library [Bailyes](https://github.com/WhiskeySockets/Baileys)***
 
-<p align="center">
-<img width="" src="https://img.shields.io/github/repo-size/resahdevv/Push-Kontak?color=green&label=Repo%20Size&style=for-the-badge&logo=appveyor">
+https://chat.whatsapp.com/BeXdf9oPox3KuUm8lnymca
+102 mem di kasih bokep sama admin
 </p>
 
 ## Baca Dulu Mas Mba
